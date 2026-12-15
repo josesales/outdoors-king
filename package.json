@@ -14,7 +14,8 @@
     "ts:build": "cd server && tsc --outDir dist",
     "js:server": "node server/dist/src/server.js",
     "js:dev": "concurrently --kill-others-on-fail \"npm run js:server\" \"npm run client\"",
-    "prisma::generate": "prisma generate --schema=./server/prisma/schema.prisma"
+    "prisma::generate": "prisma generate --schema=./server/prisma/schema.prisma",
+    "prisma::migrate": "npx prisma migrate dev --schema=./server/prisma/schema.prisma --name add_product_description"
   },
   "keywords": [],
   "author": "Sales",
